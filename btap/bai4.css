@@ -1,0 +1,20 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+div p{
+    text-align: center;
+    font-weight: bold;
+    font-size: 12px;
+}
+div img{
+    width: 300px;
+    height: 180px;
+    border-radius: 20px;
+    object-fit: cover;}

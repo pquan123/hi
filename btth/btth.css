@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: #1e1e1e;
+    height: 97px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+}
+header h1{
+    color: #d4af37;
+}
+header nav a{
+    color: #dddddd;
+    text-decoration: none;
+    font-size: 17.4px;
+    font-weight: 700;
+    margin: 10px;
+}
+main{
+    display: flex;
+    background-color: antiquewhite;
+    gap: 20px;
+
+}
+main div{
+    height: 700px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    margin: 30px 25px;
+    padding: 30px;
+    max-width: 550px;
+    text-align: left;
+    margin: 50px;
+}
+main h2{
+    color: #d4af37;
+    font-weight: 700px;
+    padding-bottom: 20px;
+}
+main p{
+    font-size: 15px;
+    line-height: 30px;
+    font-weight: 500;
+    margin-bottom: 50px;
+
+}
+footer{
+    background-color: #1e1e1e;
+    height: 78px;
+    top: 780px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+footer p{
+    color: white;
+}
+footer .chantrang{
+    color: white;
+}

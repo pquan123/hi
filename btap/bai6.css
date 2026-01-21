@@ -1,0 +1,56 @@
+body{
+    background-color: antiquewhite;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+header{
+    background-color: black;
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+header a{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+
+section{
+    margin: 40px 0;
+}
+
+section img{
+    width: 470px;
+    padding: 10px;
+}
+section p{
+    font-size: 15px;
+    color: rgb(127,148,180);
+}
+section .doc{
+    color: rgb(220,187,122);
+}
+section .menu{
+    background-color: white;
+    width: 510px;
+    margin: auto;   
+    border-radius: 15px;
+}
+section .huy{
+    background-color: white;
+    text-align: left;
+    padding-left: 20px;
+    margin: 20px 500px;
+}
+footer{
+    background-color: black;
+    padding: 10px;
+
+}
+footer p{
+    color: white;
+}
